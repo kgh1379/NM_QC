@@ -1,0 +1,48 @@
+{
+    "model_info": {
+        "107": {
+            "name": "CRC-25 PET",
+            "company": "Capintec",
+            "serial_no": "270216",
+            "install_loc": "PET-CT 주사실",
+            "install_date": "2023-11-06"
+        },
+        "99": {
+            "name": "CRC-25 R",
+            "company": "Capintec",
+            "serial_no": "250862",
+            "install_loc": "핵의학과",
+            "install_date": "2020-05-10"
+        },
+        "105": {
+            "name": "CRC-55t",
+            "company": "Capintec",
+            "serial_no": "531371H",
+            "install_loc": "핵의학과",
+            "install_date": "2021-03-15"
+        },
+        "106": {
+            "name": "CRC-Ultra",
+            "company": "Capintec",
+            "serial_no": "410053",
+            "install_loc": "핵의학과",
+            "install_date": "2022-08-20"
+        }
+    },
+    "reference_info": {
+        "76": {
+            "name": "Cs-137 (2009-07-01)",
+            "company": "Capintec",
+            "activity": "199.7",
+            "activity_unit": "μCi",
+            "calib_date": "2009-07-01 00:00"
+        },
+        "77": {
+            "name": "Ba-133 (2009-07-01)",
+            "company": "Capintec",
+            "activity": "205.3",
+            "activity_unit": "μCi",
+            "calib_date": "2009-07-01 00:00"
+        }
+    }
+}

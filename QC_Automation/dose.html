@@ -1,0 +1,493 @@
+<html xmlns="http://www.w3.org/1999/xhtml" lang="eng" xml:lang="eng"><input type="hidden" id="__yoroi_connector_api_injected_type" value="prod"><!--<![endif]--><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>Dose Calibarotor</title>
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,Chrome=1">
+<link type="text/css" rel="stylesheet" href="/css/common_v2.css">
+<link type="text/css" rel="stylesheet" href="/css/does.css">
+<!--[if lt IE 8]>
+	<script src="http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE8.js">IE7_PNG_SUFFIX=".png";</script>
+<![endif]-->
+<script type="text/javascript" src="/script/jquery.min.3.3.1.js"></script><script src="chrome-extension://idnnbdplmphpflfnlkomgpfbpcgelopg/inpage.js" id="xverse-wallet-provider" data-is-priority="true"></script>
+<script type="text/javascript" src="/script/common.js"></script>
+<script type="text/javascript" src="/script/user.js"></script>
+<script type="text/javascript" src="/script/regist.js"></script>
+
+<script language="javascript" src="/script/jquery-ui.min.js"></script>
+<script language="javascript" src="/script/jquery.ui.datepicker-ko.js"></script>
+<link rel="stylesheet" type="text/css" href="/css/jquery-flick.css">
+<style type="text/css">
+	.ui-datepicker{width:17em;}
+	.ui-datepicker table{width:100%;}
+	.ui-datepicker th { padding: .2em .0em;}
+	.ui-datepicker td span, .ui-datepicker td a { padding: .0em; text-align:center;}
+	.ui-datepicker select.ui-datepicker-month, { width: 20%;}
+	.ui-datepicker select.ui-datepicker-year { width: 40%;}
+	img.ui-datepicker-trigger { margin:3px 0 5px 4px !important; vertical-align:bottom;}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+	<div id="header">
+    	<div>
+	        <dl id="skipNavi">
+	            <dt>Skip Navigation</dt>
+	            <dd><a href="#container">Skip to contents</a></dd>
+	        </dl>
+	
+	        <h1><a href="/" title="홈으로 이동"><img src="/image/header_logo.png" alt="Dose Calibarotor 정도관리"></a></h1>    
+            
+            <ul id="gnb">
+			                				<li><a href="/regist/postform.php">점검 결과 입력</a></li>
+                				<li><a href="/regist/list.php">점검 리스트</a></li>
+                				<li><a href="/equipment/">장비 관리</a></li>
+                				<li><a href="/reference/">Reference Source 관리</a></li>
+                				<li><a href="/operator/">담당자 관리</a></li>
+                				<li><a href="/report/">Report</a></li>
+                			            </ul>
+
+            
+            <div class="util">
+				<p>접속병원 : 서울특별시 보라매병원</p>
+            	<dl>
+            		<dt>김재일님 최근방문일 :</dt>
+            		<dd>2025-03-05 15:26:05</dd>
+            	</dl>
+                <ul>
+                	<li><a href="/member/modifyform.php" title="회원정보 보기">회원정보</a></li>
+                	<li><a href="/member/logout.php" title="로그아웃">로그아웃</a></li>
+                	                </ul>
+            </div> <!-- //util -->
+    	</div>
+    </div> <!-- //header -->
+   
+    <div id="container">
+    	<div class="contents">
+
+			<div class="titArea">
+				<h2>점검 결과 입력</h2>
+				<dl>
+					<dt class="hidden">현재 페이지 경로</dt>
+					<dd>Home &gt; 점검 결과 입력</dd>
+				</dl>
+			</div>
+			
+
+			<div class="subCon">
+
+				<ul class="institutionInfo">
+					<li><span>Institution : </span>서울특별시 보라매병원</li>
+					<li><span>Number : </span>031</li>
+				</ul>
+
+				<div class="formArea">
+					<form method="post" action="regist_proc.php" name="regist_frm" id="regist_frm">
+					<input type="hidden" name="gubun" id="gubun" value="regist">
+					<input type="hidden" name="page" id="page" value="">
+					<input type="hidden" name="regist_num" id="regist_num" value="">
+					<input type="hidden" name="hos_name" id="hos_name" value="서울특별시 보라매병원">
+					<input type="hidden" name="hos_code" id="hos_code" value="031">
+					<input type="hidden" name="reg_id" id="reg_id" value="d031_adm">
+					<input type="hidden" name="check_status" id="check_status" value="I">
+						<fieldset>
+							<legend>입력</legend>
+
+							<h3 class="subTit tm0">Dose calibrator Info.</h3>
+							<table class="inputTbl">
+								<colgroup>
+									<col style="width: 15%;">
+									<col style="width: 35%;">
+									<col style="width: 15%;">
+									<col style="width: 35%;">
+								</colgroup>
+								<tbody>
+									<tr>
+										<th>Category</th>
+										<td colspan="3" class="multi">
+											<label for="category1"><input type="radio" name="category" id="category1" value="1" checked="">Constancy (매일)</label>
+																						<div>
+												<select name="yearv" id="yearv">
+																										<option value="2019">2019</option>
+																										<option value="2020">2020</option>
+																										<option value="2021">2021</option>
+																										<option value="2022">2022</option>
+																										<option value="2023">2023</option>
+																										<option value="2024">2024</option>
+																										<option value="2025" selected="">2025</option>
+																										<option value="2026">2026</option>
+																									</select>
+												<span>년</span>
+												<select name="monthv" id="monthv">
+																																							<option value="01">01</option>
+																																							<option value="02">02</option>
+																																							<option value="03" selected="">03</option>
+																																							<option value="04">04</option>
+																																							<option value="05">05</option>
+																																							<option value="06">06</option>
+																																							<option value="07">07</option>
+																																							<option value="08">08</option>
+																																							<option value="09">09</option>
+																																							<option value="10">10</option>
+																																							<option value="11">11</option>
+																																							<option value="12">12</option>
+																									</select>
+												<span>월</span>
+											</div>
+																						<label for="category2"><input type="radio" name="category" id="category2" value="2">Linearity (분기)</label>
+																						<label for="category3"><input type="radio" name="category" id="category3" value="3">Accuracy (연간)</label>
+																					</td>
+									</tr>
+																		<tr>
+										<th><label for="model_sid">Model</label></th>
+										<td>
+											<select name="model_sid" id="model_sid" class="MODEL_CHK">
+												<option value=""> - Select -</option>
+																								<option value="107" selected="">CRC-25 PET (270216)</option>
+																								<option value="99">CRC-25 R (250862)</option>
+																								<option value="105">CRC-55t (531371H)</option>
+																								<option value="106">CRC-Ultra (410053)</option>
+																							</select>
+											<input type="hidden" name="model_chk" id="model_chk" value="107">
+										</td>
+										<th>제조사</th>
+										<td><span id="company">Capintec</span></td>
+									</tr>
+									<tr>
+										<th>Serial No</th>
+										<td><span id="serial_no">270216</span></td>
+										<th>설치장소</th>
+										<td><span id="install_loc">PET-CT 주사실</span></td>
+									</tr>
+									<tr>
+										<th>설치일자</th>
+										<td><span id="install_date">2023-11-06</span></td>
+										<th>담당자</th>
+										<td><span id="operator"></span></td>
+									</tr>
+									<tr>
+										<th>관리자 1</th>
+										<td><span id="administrator1"></span></td>
+										<th>관리자 2</th>
+										<td><span id="administrator2"></span></td>
+									</tr>
+								</tbody>
+							</table>
+																					<h3 class="subTit">Reference Source Info.</h3>
+							<table class="inputTbl">
+								<colgroup>
+									<col style="width: 15%;">
+									<col style="width: 35%;">
+									<col style="width: 15%;">
+									<col style="width: 35%;">
+								</colgroup>
+								<tbody>
+									<tr>
+										<th><label for="">핵종</label></th>
+										<td>
+											<select name="ref1_nuclide_sid" id="ref1_nuclide_sid" class="REFERENCE_CHK">
+												<option value=""> - Select -</option>
+																								<option value="77">Ba-133 (2009-07-01)</option>
+																								<option value="76">Cs-137 (2009-07-01)</option>
+																							</select>
+										</td>
+										<th>제조사</th>
+										<td><span id="ref1_company"></span></td>
+									</tr>
+									<tr>
+										<th>Activity</th>
+										<td><span id="ref1_activity_view"></span>
+												<input type="hidden" name="ref1_activity" id="ref1_activity" value="">
+												<span id="ref1_activity_unit"></span>
+												<input type="hidden" name="ref1_activity_unit_num" id="ref1_activity_unit_num" value="">
+										</td>
+										<th>Calibration date</th>
+										<td><span id="ref1_calib_date_view"></span>
+												<input type="hidden" name="ref1_calib_date" id="ref1_calib_date" value="">
+												<input type="hidden" name="ref1_calib_time" id="ref1_calib_time" value="">
+										</td>
+									</tr>
+								</tbody>
+							</table>
+							<h3 class="subTit">Result Data.</h3>
+							<table class="inputTbl">
+								<colgroup>
+									<col style="width: 15%;">
+									<col style="width: 35%;">
+									<col style="width: 15%;">
+									<col style="width: 35%;">
+								</colgroup>
+								<tbody>
+									<tr>
+										<th><label for="res_checkdate">측정일자</label></th>
+										<td class="multi">
+											<input type="text" name="res_checkdate" id="res_checkdate" class="date hasDatepicker" value="" readonly="" style="width: 120px;"><img class="ui-datepicker-trigger" src="/image/icon_calendar.png" alt="..." title="..." style="margin-left: 10px;">
+										</td>
+
+										<th><label for="">측정시간</label></th>
+										<td class="multi">
+																						<select name="hourv" id="hourv">
+																																			<option value="00">00</option>
+																																			<option value="01">01</option>
+																																			<option value="02">02</option>
+																																			<option value="03">03</option>
+																																			<option value="04">04</option>
+																																			<option value="05">05</option>
+																																			<option value="06">06</option>
+																																			<option value="07">07</option>
+																																			<option value="08">08</option>
+																																			<option value="09">09</option>
+																																			<option value="10">10</option>
+																																			<option value="11">11</option>
+																																			<option value="12">12</option>
+																																			<option value="13">13</option>
+																																			<option value="14">14</option>
+																																			<option value="15">15</option>
+																																			<option value="16">16</option>
+																																			<option value="17">17</option>
+																																			<option value="18">18</option>
+																																			<option value="19">19</option>
+																																			<option value="20">20</option>
+																																			<option value="21">21</option>
+																																			<option value="22">22</option>
+																																			<option value="23">23</option>
+																						</select>
+											<span>:</span>
+											<select name="minutev" id="minutev">
+																																			<option value="00">00</option>
+																																			<option value="01">01</option>
+																																			<option value="02">02</option>
+																																			<option value="03">03</option>
+																																			<option value="04">04</option>
+																																			<option value="05">05</option>
+																																			<option value="06">06</option>
+																																			<option value="07">07</option>
+																																			<option value="08">08</option>
+																																			<option value="09">09</option>
+																																			<option value="10">10</option>
+																																			<option value="11">11</option>
+																																			<option value="12">12</option>
+																																			<option value="13">13</option>
+																																			<option value="14">14</option>
+																																			<option value="15">15</option>
+																																			<option value="16">16</option>
+																																			<option value="17">17</option>
+																																			<option value="18">18</option>
+																																			<option value="19">19</option>
+																																			<option value="20">20</option>
+																																			<option value="21">21</option>
+																																			<option value="22">22</option>
+																																			<option value="23">23</option>
+																																			<option value="24">24</option>
+																																			<option value="25">25</option>
+																																			<option value="26">26</option>
+																																			<option value="27">27</option>
+																																			<option value="28">28</option>
+																																			<option value="29">29</option>
+																																			<option value="30">30</option>
+																																			<option value="31">31</option>
+																																			<option value="32">32</option>
+																																			<option value="33">33</option>
+																																			<option value="34">34</option>
+																																			<option value="35">35</option>
+																																			<option value="36">36</option>
+																																			<option value="37">37</option>
+																																			<option value="38">38</option>
+																																			<option value="39">39</option>
+																																			<option value="40">40</option>
+																																			<option value="41">41</option>
+																																			<option value="42">42</option>
+																																			<option value="43">43</option>
+																																			<option value="44">44</option>
+																																			<option value="45">45</option>
+																																			<option value="46">46</option>
+																																			<option value="47">47</option>
+																																			<option value="48">48</option>
+																																			<option value="49">49</option>
+																																			<option value="50">50</option>
+																																			<option value="51">51</option>
+																																			<option value="52">52</option>
+																																			<option value="53">53</option>
+																																			<option value="54">54</option>
+																																			<option value="55">55</option>
+																																			<option value="56">56</option>
+																																			<option value="57">57</option>
+																																			<option value="58">58</option>
+																																			<option value="59">59</option>
+																						</select>
+										</td>
+									</tr>
+									<tr>
+										<th>육안검사</th>
+										<td class="multi">
+											<label for="res_micrography1"><input type="radio" name="res_micrography" id="res_micrography1" class="" alt="" kind="" value="1"> Yes</label><label for="res_micrography2"><input type="radio" name="res_micrography" id="res_micrography2" class="" alt="" kind="" value="0"> No</label>										</td>
+										<th><label for="">배후방사능(BKG)</label></th>
+										<td class="multi">
+											<input type="text" name="res_bkg" id="res_bkg" value="" class="onlynumber" style="width: 100px;">
+											<span id="res_bkg_unit"></span>
+										</td>
+									</tr>
+									<tr>
+										<th>핵종 1</th>
+										<td colspan="3" class="multi">
+											<select name="res_nuclide1_sid" id="res_nuclide1_sid" style="width: 150px;" class="CALCULATED">
+												<option value=""> - Select -</option>
+																								<option value="12">Ba-133</option>
+																								<option value="11">Cs-137</option>
+																							</select>
+
+											<label for="res_measured_act1" class="lm30">Measured Act. :</label>
+											<input type="text" name="res_measured_act1" id="res_measured_act1" value="" class="onlynumber" style="width: 150px;">
+											<span id="res_measured_act1_unit"></span>
+
+											<span for="" class="lm30">Calculated act. : 
+											<span id="res_calculated_act1_view"></span>
+											<input type="hidden" name="res_calculated_act1" id="res_calculated_act1" value="">
+											<span id="res_calculated_act1_unit"></span>
+											</span>
+										</td>
+									</tr>
+									<tr>
+										<th>핵종 2</th>
+										<td colspan="3" class="multi">
+											<select name="res_nuclide2_sid" id="res_nuclide2_sid" style="width: 150px;" class="CALCULATED">
+												<option value=""> - Select -</option>
+																								<option value="1">Tc-99m</option>
+																								<option value="2">I-131</option>
+																								<option value="3">I-123</option>
+																								<option value="4">Tl-201</option>
+																								<option value="5">Ga-67</option>
+																								<option value="6">In-111</option>
+																								<option value="7">F-18</option>
+																								<option value="8">C-11</option>
+																								<option value="9">N-13</option>
+																								<option value="10">O-15</option>
+																								<option value="11">Cs-137</option>
+																								<option value="12">Ba-133</option>
+																								<option value="13">Co-57</option>
+																							</select>
+
+											<label for="res_measured_act2" class="lm30">Measured Act. :</label>
+											<input type="text" name="res_measured_act2" id="res_measured_act2" value="" class="onlynumber" style="width: 150px;">
+											<span id="res_measured_act2_unit"></span>
+
+											<span for="" class="lm30">Calculated act. : 
+											<span id="res_calculated_act2_view"></span>
+											<input type="hidden" name="res_calculated_act2" id="res_calculated_act2" value="">
+											<span id="res_calculated_act2_unit"></span>
+											</span>
+										</td>
+									</tr>
+									<tr>
+										<th>핵종 3</th>
+										<td colspan="3" class="multi">
+											<select name="res_nuclide3_sid" id="res_nuclide3_sid" style="width: 150px;" class="CALCULATED">
+												<option value=""> - Select - </option>
+																								<option value="1">Tc-99m</option>
+																								<option value="2">I-131</option>
+																								<option value="3">I-123</option>
+																								<option value="4">Tl-201</option>
+																								<option value="5">Ga-67</option>
+																								<option value="6">In-111</option>
+																								<option value="7">F-18</option>
+																								<option value="8">C-11</option>
+																								<option value="9">N-13</option>
+																								<option value="10">O-15</option>
+																								<option value="11">Cs-137</option>
+																								<option value="12">Ba-133</option>
+																								<option value="13">Co-57</option>
+																							</select>
+
+											<label for="res_measured_act3" class="lm30">Measured Act. :</label>
+											<input type="text" name="res_measured_act3" id="res_measured_act3" value="" class="onlynumber" style="width: 150px;">
+											<span id="res_measured_act3_unit"></span>
+
+											<span for="" class="lm30">Calculated act. : 
+											<span id="res_calculated_act3_view"></span>
+											<input type="hidden" name="res_calculated_act3" id="res_calculated_act3" value="">
+											<span id="res_calculated_act3_unit"></span>
+											</span>
+										</td>
+									</tr>
+									<tr>
+										<th>% off</th>
+										<td class="multi">
+											<select name="res_deviation_sel" id="res_deviation_sel" class="DEVIATION" style=""><option value=""> - Select -</option><option value="1">핵종 1</option><option value="2">핵종 2</option><option value="3">핵종 3</option></select>											<span for="" class="lm30">deviation : 
+											<span id="res_deviation_view"></span> %
+											<input type="hidden" name="res_deviation" id="res_deviation" value="">
+											</span>
+										</td>
+										<th><label for="">시행자</label></th>
+										<td>
+											<select name="res_operator_sid" id="res_operator_sid">
+												<option value=""> - Select -</option>
+																							</select>
+										</td>
+									</tr>
+								</tbody>
+							</table>
+
+							<ul class="note">
+															<li>※ 허용 범위: ± 0 ~ 5 % : 계속 사용 가능, ± 5 ~ 10 % : 보정 값 적용 후 사용 가능, ± 10 % 이상 : 사용 중지 후 수리 및 교정 후 사용 가능</li>
+															<li class="fcRed">※ 최초 저장 후 30일<!-- 48시간 -->이 지나거나 입력 완료시 수정 불가</li>
+							</ul>
+															<div class="btn btnArea">
+									<input type="submit" value="저장" class="btnDef">
+																	</div>
+																				</fieldset>
+					</form>
+				</div>
+								<div class="tm30 bm30">
+								<table class="listTbl">
+					<colgroup>
+						<col style="width: 5%;">
+						<col style="width: 8%;">
+						<col style="width: 7%;">
+						<col style="width: 12%;">
+						<col style="width: 4%;">
+						<col style="width: 9%;">
+												<col style="width: 12%;">
+						<col style="width: 12%;">
+						<col style="width: 12%;">
+												<col style="width: 6%;">
+						<col style="width: 8%;">
+						<col style="width: 5%;">
+					</colgroup>
+					<thead>
+						<tr>
+							<th rowspan="2">No.</th>
+							<th rowspan="2">Model /<br>Serial no.</th>
+							<th rowspan="2">핵 종</th>
+							<th colspan="6">Result</th>
+							<th rowspan="2">상태</th>
+							<th rowspan="2">저장일시</th>
+							<th rowspan="2">관리</th>
+						</tr>
+						<tr>
+							<th>측정일시</th>
+							<th>단위</th>
+													<th>BKG</th>
+							<th>핵종1 / M / C</th>
+							<th>핵종2 / M / C</th>
+							<th>핵종3 / M / C</th>
+												</tr>
+					</thead>
+											<tbody><tr>
+							<td colspan="11" style="height:50px;"> 등록된 결과가 없습니다. </td>
+						</tr>
+											</tbody>
+				</table>
+				</div>
+							</div>
+			<!-- //subCon -->
+
+  		</div> <!-- //contents -->
+    </div> <!-- //container -->
+	
+	
+	
+</div> <!-- //wrapper -->
+
+
+
+<div id="ui-datepicker-div" class="ui-datepicker ui-widget ui-widget-content ui-helper-clearfix ui-corner-all"></div><deepl-input-controller></deepl-input-controller></body></html>
